@@ -25,21 +25,19 @@ function App() {
     <CartProvider>
       <Router>
       <Navbar />
-
-      <Routes>
-        
-        <Route path="/" element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/products" element={<Products />} />
-        <Route path="/contact" element={<Contact />} />
-       <Route path="/cart" element={<Cart />} />
+      <Routes>  
+         <Route path="/" element={<Home />} />
+         <Route path="/about" element={<About />} />
+         <Route path="/products" element={<Products />} />
+         <Route path="/contact" element={<Contact />} />
+         <Route path="/cart" element={<Cart />} />
          <Route path="/brandy" element={<Brandy />} />
          <Route path="/rum" element={<Rum />} />
-          <Route path="/vodka" element={<Vodka />} />
-           <Route path="/checkout" element={<Checkout />} />
+         <Route path="/vodka" element={<Vodka />} />
+         <Route path="/checkout" element={<Checkout />} />
       </Routes>
       <Footer />
-    </Router>
+      </Router>
     </CartProvider>
     </>
   )
