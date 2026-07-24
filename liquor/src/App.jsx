@@ -23,7 +23,7 @@ function App() {
   return (
     <>
     <CartProvider>
-      <Router>
+      <Router basename="/LiquourStore">
       <Navbar />
       <Routes>  
          <Route path="/" element={<Home />} />
